@@ -1,0 +1,46 @@
+body {
+    background-color: #ffa8b1
+}
+
+h1, h2, h3, a{
+    color: #b01719
+}
+
+a:hover {
+    color: #5e0d0e;
+}
+
+p {
+    background-color: #ff8385;
+    padding: 25px;
+    margin-left: 25px;
+    margin-right: 150px;
+}
+
+th {
+    border: #b01719 groove 5px;
+}
+
+td.a {
+    border: #a53a42 groove 5px;
+}
+
+td.b {
+    border: #d37f43 groove 5px;
+}
+
+td.c {
+    border: #3d753d groove 5px;
+}
+
+td.d {
+    border: #3d7575 groove 5px;
+}
+
+td.e {
+    border: #96446b groove 5px;
+}
+
+ul {
+    border: #a53a42 dashed 5px;
+}

@@ -1,0 +1,56 @@
+/*
+  white: #FFFFFF
+  dark blue: #344494 - 8.75 contrast - accent 1
+  dark oraange: #ad4b00 - 5.55 contrast - accent 2
+*/
+
+header {
+  color: #344494;
+}
+
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border: #344494 inset 5px;
+  padding: 8px
+}
+
+table {
+  border-collapse: collapse;
+}
+
+a{
+  color: #344494;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ad4b00;
+}
+
+p.text {
+  background-color: #344494;
+  color: #ffffff;
+  width: 800px;
+  padding: 15px 30px 30px 30px;
+  border: #ad4b00 double 8px; 
+  margin-top: auto;
+  margin-right: auto;
+  margin-bottom: auto;
+  margin-left: auto;
+}
+
+div {
+  background-color: #344494;
+  width: 646px;
+  padding: 15px 30px 30px 30px;
+  border: #ad4b00 groove 10px; 
+  margin: auto;
+}
+
+body {
+  padding: 5px;
+}
